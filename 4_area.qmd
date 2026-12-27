@@ -20,10 +20,10 @@ $$
 
 ### Materials
 
--   [ ] Yarn
--   [ ] Paper for labels
--   [ ] Scale
--   [ ] Paraffin dispenser with paraffin wax
+- [ ] Yarn
+- [ ] Paper for labels
+- [ ] Scale
+- [ ] Paraffin dispenser with paraffin wax
 
 ### Method
 

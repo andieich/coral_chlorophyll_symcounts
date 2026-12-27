@@ -6,13 +6,13 @@ title: "Chlorophyll"
 
 ### Materials
 
--   [ ] Acetone (2 mL per sample)
--   [ ] Centrifuge with rotor 12154
--   [ ] Ice
--   [ ] 1,000 µL pipette and tips (2 tips per sample)
--   [ ] Vortexter
--   [ ] Centrifuge
--   [ ] Kimwipes
+- [ ] Acetone (2 mL per sample)
+- [ ] Centrifuge with rotor 12154
+- [ ] Ice
+- [ ] 1,000 µL pipette and tips (2 tips per sample)
+- [ ] Vortexter
+- [ ] Centrifuge
+- [ ] Kimwipes
 
 ### Method
 
@@ -56,14 +56,14 @@ The photometer automatically blank-corrects the measurements which can lead to w
 
 ### Materials
 
--   [ ] Vortexter
--   [ ] Centrifuge with rotor 12154
--   [ ] Ice
--   [ ] Acetone
--   [ ] Kimwipes
--   [ ] 1000 µL pipette & tips
--   [ ] BioTek Epoch2 microplate reader
--   [ ] Quartz cuvette (dark and shattered)
+- [ ] Vortexter
+- [ ] Centrifuge with rotor 12154
+- [ ] Ice
+- [ ] Acetone
+- [ ] Kimwipes
+- [ ] 1000 µL pipette & tips
+- [ ] BioTek Epoch2 microplate reader
+- [ ] Quartz cuvette (dark and shattered)
 
 ### Method
 

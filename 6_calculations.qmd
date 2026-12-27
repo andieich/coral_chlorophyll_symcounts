@@ -59,7 +59,7 @@ library(gt)
 #| echo: false
 #| warning: false
 dat_chl <- normalise_chl_per_area(dat_overview,
-                                    path_to_biotekfolder = "~/Desktop/test_files")
+                                    path_to_biotekfolder = "PhD/coral_physiology/charlotte/photometer_files/before_bleaching", is_googledrive = T)
 ```
 
 ```{r}

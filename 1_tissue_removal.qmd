@@ -4,20 +4,20 @@ title: "Tissue removal"
 
 ### Materials
 
--   [ ] SCUBA tank and air gun
--   [ ] Zip-lock bags
--   [ ] Icebox with ice
--   [ ] SSW
--   [ ] Tissue homogenizer
--   [ ] 500 mL beaker
--   [ ] Scale
--   [ ] 12x 50 mL tubes (2 sets of 6)
--   [ ] 1000 µL pipette and tips without filter (3 tips per sample)
--   [ ] Vortexter
--   [ ] Ethanol 96% or 70% for cleaning
--   [ ] Centrifuge with rotor 19776
--   [ ] Aluminium foil
--   [ ] Eppendrof tubes (2 per sample) & rack
+- [ ] SCUBA tank and air gun
+- [ ] Zip-lock bags
+- [ ] Icebox with ice
+- [ ] SSW
+- [ ] Tissue homogenizer
+- [ ] 500 mL beaker
+- [ ] Scale
+- [ ] 12x 50 mL tubes (2 sets of 6)
+- [ ] 1000 µL pipette and tips without filter (3 tips per sample)
+- [ ] Vortexter
+- [ ] Ethanol 96% or 70% for cleaning
+- [ ] Centrifuge with rotor 19776
+- [ ] Aluminium foil
+- [ ] Eppendrof tubes (2 per sample) & rack
 
 ### Method
 
@@ -31,7 +31,7 @@ Work in batches of six samples at a time.
 
 3.  Store the skeleton in original sample bag in -20°C freezer until surface measurement.
 
-4.  Transfer tissue slurry into a pre-weighted (taraed) 500 mL beaker. Note the weight to estimate the volume of the tissue slurry (`w_slurry1` in metadata sheet). This will be used to estimate the total volume of the tissue slurry.
+4.  Transfer the whole tissue slurry into a pre-weighed (tared) 500 mL beaker. Note the weight (`w_slurry1` in metadata sheet). It is used as an estimate of the total volume of the tissue slurry, which contains all cells removed from the skeleton.
 
 5.  Homogenize tissue slurry for 40 s. Clean homogenizer by running it in beaker filled with SSW and wipe dry between samples. After use, clean homogenizer by running it in freshwater.
 
@@ -39,9 +39,9 @@ Work in batches of six samples at a time.
 
 7.  Centrifuge the 6 50 mL-sample tubes using rotor 19676 for 20 min at 12,000 rpm at 4 °C. This separates the symbionts (pellet) from the host tissue (supernatant).
 
-8.  With a 1000 mL pipette, remove as much supernatant as possible without damaging the pellet. Vortex to re-suspend remaining tissue slurry.
+8.  With a 1000 µL pipette, remove as much supernatant as possible without damaging the pellet. Vortex to re-suspend remaining tissue slurry.
 
-9.  Centrifuge for 10 min with the other settings as in step 6. Repeat steps 6 - 7 until all supernatant is be removed.
+9.  Centrifuge for 10 min with the other settings as in step 7. Repeat steps 8 - 9 until all supernatant is removed.
 
 10. Add 3 mL SSW (1 mL pipette, tip can be re-used when not immersed) to all tubes and vortex until solution is homogeneous.
 
